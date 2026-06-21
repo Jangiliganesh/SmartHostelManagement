@@ -1,0 +1,14 @@
+C:\Users\jangi\source\repos\SmartHostelManagement\SmartHostelManagement\bin\Debug\SmartHostelManagement.exe.config
+C:\Users\jangi\source\repos\SmartHostelManagement\SmartHostelManagement\bin\Debug\SmartHostelManagement.exe
+C:\Users\jangi\source\repos\SmartHostelManagement\SmartHostelManagement\bin\Debug\SmartHostelManagement.pdb
+C:\Users\jangi\source\repos\SmartHostelManagement\SmartHostelManagement\obj\Debug\SmartHostelManagement.csproj.AssemblyReference.cache
+C:\Users\jangi\source\repos\SmartHostelManagement\SmartHostelManagement\obj\Debug\SmartHostelManagement.csproj.CoreCompileInputs.cache
+C:\Users\jangi\source\repos\SmartHostelManagement\SmartHostelManagement\obj\Debug\SmartHostelManagement.exe
+C:\Users\jangi\source\repos\SmartHostelManagement\SmartHostelManagement\obj\Debug\SmartHostelManagement.pdb
+D:\Veda Projects\SmartHostelManagement\SmartHostelManagement\bin\Debug\SmartHostelManagement.exe.config
+D:\Veda Projects\SmartHostelManagement\SmartHostelManagement\bin\Debug\SmartHostelManagement.exe
+D:\Veda Projects\SmartHostelManagement\SmartHostelManagement\bin\Debug\SmartHostelManagement.pdb
+D:\Veda Projects\SmartHostelManagement\SmartHostelManagement\obj\Debug\SmartHostelManagement.csproj.AssemblyReference.cache
+D:\Veda Projects\SmartHostelManagement\SmartHostelManagement\obj\Debug\SmartHostelManagement.csproj.CoreCompileInputs.cache
+D:\Veda Projects\SmartHostelManagement\SmartHostelManagement\obj\Debug\SmartHostelManagement.exe
+D:\Veda Projects\SmartHostelManagement\SmartHostelManagement\obj\Debug\SmartHostelManagement.pdb
